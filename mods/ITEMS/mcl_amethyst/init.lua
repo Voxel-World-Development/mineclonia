@@ -182,4 +182,4 @@ local modpath = core.get_modpath(modname)
 dofile(modpath .. "/grow.lua")
 
 -- Level generation.
-mcl_levelgen.register_levelgen_script (modpath .. "/lg_register.lua")
+mcl_levelgen.register_levelgen_script(modpath .. "/lg_register.lua")
